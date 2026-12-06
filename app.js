@@ -351,7 +351,7 @@
       ctx.textAlign = 'right';
       ctx.fillStyle = '#4A3B32';
       ctx.font = '400 ' + Math.round(R * 0.078) + 'px "Jua", "Gowun Dodum", sans-serif';
-      var label = m.w;
+      var label = (m.w || m.n).replace(/\s*\(.*$/, '').trim();
       if (label.length > 7) label = label.slice(0, 6) + '…';
       ctx.fillText(label, R * 0.90, 0);
       ctx.restore();
