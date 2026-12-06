@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="오늘 뭐 먹지? 메뉴 룰렛">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF6EC"/>
+      <stop offset="55%" stop-color="#FFE8F0"/>
+      <stop offset="100%" stop-color="#F0E7FB"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#g)"/>
+  <circle cx="32" cy="35" r="21.5" fill="#fff"/>
+  <path d="M32 35 L32 13.5 A21.5 21.5 0 0 1 50.6 24.3 Z" fill="#FFE2CB"/>
+  <path d="M32 35 L50.6 24.3 A21.5 21.5 0 0 1 50.6 45.7 Z" fill="#FFD9E4"/>
+  <path d="M32 35 L50.6 45.7 A21.5 21.5 0 0 1 32 56.5 Z" fill="#D8F1E4"/>
+  <path d="M32 35 L32 56.5 A21.5 21.5 0 0 1 13.4 45.7 Z" fill="#E6DDFA"/>
+  <path d="M32 35 L13.4 45.7 A21.5 21.5 0 0 1 13.4 24.3 Z" fill="#FFF2C9"/>
+  <path d="M32 35 L13.4 24.3 A21.5 21.5 0 0 1 32 13.5 Z" fill="#FFE6DA"/>
+  <g stroke="#fff" stroke-width="1.8">
+    <path d="M32 35 L32 13.5M32 35 L50.6 24.3M32 35 L50.6 45.7M32 35 L32 56.5M32 35 L13.4 45.7M32 35 L13.4 24.3"/>
+  </g>
+  <circle cx="32" cy="35" r="5.6" fill="#fff" stroke="#F4E2D2" stroke-width="1.4"/>
+  <circle cx="32" cy="35" r="1.7" fill="#DE8A4C"/>
+  <path d="M32 4.5 L37 12.4 L27 12.4 Z" fill="#B4682C"/>
+  <circle cx="32" cy="9.6" r="1.5" fill="#fff" opacity=".9"/>
+</svg>

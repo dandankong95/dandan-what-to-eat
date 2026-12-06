@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오늘 뭐 먹지? — 메뉴 룰렛 &amp; 자취 냉장고 파먹기 | 단단콩</title>
+<meta name="description" content="한 끼 고민 3초 컷. 한식·중식·일식·양식·야식·자취초간단 필터로 룰렛을 돌리면 오늘 메뉴와 1인분 칼로리·예산·추천 반찬까지. 냉장고 재료를 고르면 지금 만들 수 있는 초간단 레시피를 알려 드려요. 광고·회원가입 없이 기록은 내 폰에만 저장돼요.">
+<meta name="keywords" content="오늘 뭐 먹지,메뉴 룰렛,점심 메뉴 추천,저녁 메뉴 추천,냉장고 파먹기,자취 요리,자취생 레시피,3분 레시피,간단 요리,혼밥,메뉴 정하기,단단콩">
+<meta name="author" content="단단콩">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://dandankong95.github.io/dandan-what-to-eat/">
+
+<!-- 공유 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="오늘 뭐 먹지?">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="오늘 뭐 먹지? — 돌려돌려 메뉴 룰렛">
+<meta property="og:description" content="필터 고르고 룰렛만 돌리면 오늘 메뉴 끝. 1인분 칼로리·예산·추천 반찬까지. 냉장고 재료로 3분 레시피도. 기록은 내 폰에만.">
+<meta property="og:url" content="https://dandankong95.github.io/dandan-what-to-eat/">
+<meta property="og:image" content="https://dandankong95.github.io/dandan-what-to-eat/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="오늘 뭐 먹지? 메뉴 룰렛과 냉장고 파먹기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="오늘 뭐 먹지? — 돌려돌려 메뉴 룰렛">
+<meta name="twitter:description" content="한 끼 고민 3초 컷 · 메뉴 룰렛 · 냉장고 파먹기 · 스토리 카드">
+<meta name="twitter:image" content="https://dandankong95.github.io/dandan-what-to-eat/og.png">
+
+<meta name="theme-color" content="#FFFBF5">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="오늘 뭐 먹지?">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "오늘 뭐 먹지? — 메뉴 룰렛 & 자취 냉장고 파먹기",
+  "url": "https://dandankong95.github.io/dandan-what-to-eat/",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko",
+  "description": "한식·중식·일식·양식·야식·자취초간단 필터로 돌리는 메뉴 룰렛과, 냉장고 재료로 지금 만들 수 있는 초간단 레시피 추천, 인스타 스토리용 1080×1350 결과 카드를 제공하는 무료 웹앱. 기록은 기기 안에만 저장됩니다.",
+  "author": { "@type": "Person", "name": "단단콩" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+
+<style>
+:root{
+  --cream:#FFFBF5;
+  --paper:#FFFFFF;
+  --peach-1:#FFF0E3;
+  --peach-2:#FFDFC8;
+  --peach:#DE8A4C;
+  --peach-d:#B4682C;
+  --mint-1:#E9F6EF;
+  --mint-2:#CFEBDD;
+  --mint:#4F9E7C;
+  --mint-d:#3A7E61;
+  --lav-1:#F3EEFC;
+  --lav:#8A6FC4;
+  --gold:#D9A441;
+  --ink:#3C3330;
+  --ink2:#6E625C;
+  --sub:#9C9089;
+  --faint:#D2C7C0;
+  --line:rgba(60,51,48,.10);
+  --line2:rgba(60,51,48,.18);
+  --red:#D8574C;
+  --red-bg:#FDECE9;
+  --amber:#B87C11;
+  --amber-bg:#FFF4DA;
+  --shadow:0 14px 34px rgba(180,104,44,.10);
+  --shadow-s:0 6px 16px rgba(180,104,44,.08);
+  --r:24px;
+  --nav-h:66px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none !important}
+html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:
+    radial-gradient(1100px 480px at 92% -8%, #FFE9D6 0%, rgba(255,233,214,0) 62%),
+    radial-gradient(900px 520px at -6% 6%, #EAF7F0 0%, rgba(234,247,240,0) 58%),
+    var(--cream);
+  color:var(--ink);
+  font-family:"Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-size:16px;
+  line-height:1.6;
+  letter-spacing:-.01em;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+  min-height:100vh;
+  padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 26px);
+}
+button,input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+a{color:var(--peach-d)}
+h1,h2,h3,h4{margin:0;font-family:"Jua","Gowun Dodum",system-ui,sans-serif;font-weight:400;letter-spacing:-.02em}
+h2{font-size:20px}
+h3{font-size:17.5px}
+small{font-size:12.5px}
+.wrap{max-width:520px;margin:0 auto;padding:0 16px}
+
+/* ── 상단 ── */
+.top{
+  position:sticky;top:0;z-index:30;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:calc(10px + env(safe-area-inset-top,0px)) 16px 10px;
+  background:linear-gradient(180deg, rgba(255,251,245,.96) 0%, rgba(255,251,245,.82) 70%, rgba(255,251,245,0) 100%);
+  backdrop-filter:blur(10px);
+}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-ico{
+  width:42px;height:42px;border-radius:14px;flex:0 0 auto;
+  display:grid;place-items:center;font-size:22px;
+  background:linear-gradient(140deg,#FFE7D3,#FFD9E3 55%,#E8DDFA);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.9), var(--shadow-s);
+}
+.brand b{display:block;font-family:"Jua",sans-serif;font-size:18px;line-height:1.25;font-weight:400}
+.brand span{display:block;font-size:11.5px;color:var(--sub);letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.icon-btn{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;
+  background:var(--paper);box-shadow:var(--shadow-s);color:var(--peach-d);
+  font-family:"Jua",sans-serif;font-size:17px;
+}
+
+/* ── 탭 ── */
+.tab{display:none}
+.tab.active{display:block;animation:fadeup .32s ease both}
+@keyframes fadeup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ── 카드 공통 ── */
+.card{
+  background:rgba(255,255,255,.88);
+  border-radius:var(--r);
+  box-shadow:var(--shadow);
+  border:1px solid rgba(255,255,255,.9);
+  padding:20px;
+  margin:14px 0;
+}
+.hero{
+  background:
+    radial-gradient(420px 220px at 100% 0%, rgba(255,214,182,.55), rgba(255,214,182,0) 70%),
+    radial-gradient(320px 220px at 0% 100%, rgba(207,235,221,.6), rgba(207,235,221,0) 70%),
+    linear-gradient(150deg,#FFFDF9,#FFF6EC);
+  padding:22px 20px 18px;
+}
+.hero-kicker{font-size:10.5px;letter-spacing:.16em;color:var(--peach-d);opacity:.85;font-weight:700}
+.hero-title{font-family:"Jua",sans-serif;font-size:30px;line-height:1.28;margin-top:6px}
+.hero-title em{font-style:normal;color:var(--peach-d)}
+.hero-note{margin:10px 0 0;font-size:12.5px;color:var(--ink2);line-height:1.65}
+
+/* ── 끼니 선택 ── */
+.meal-row{display:flex;gap:7px;margin-top:14px;flex-wrap:wrap}
+.meal{
+  padding:7px 14px;border-radius:999px;font-size:13px;color:var(--ink2);
+  background:rgba(255,255,255,.85);border:1px solid var(--line);
+}
+.meal.on{background:var(--peach);border-color:var(--peach);color:#fff;box-shadow:0 6px 14px rgba(222,138,76,.28)}
+
+/* ── 필터 칩 ── */
+.filters{
+  display:flex;gap:7px;overflow-x:auto;padding:6px 2px 8px;margin:2px -2px 0;
+  scrollbar-width:none;
+}
+.filters::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto;padding:8px 14px;border-radius:999px;font-size:13px;
+  background:rgba(255,255,255,.9);border:1px solid var(--line);color:var(--ink2);
+  white-space:nowrap;transition:.15s;
+}
+.chip.on{background:#fff;border-color:var(--peach);color:var(--peach-d);box-shadow:0 4px 12px rgba(222,138,76,.16);font-weight:700}
+.chip .n{font-size:11px;color:var(--sub);margin-left:2px}
+
+/* ── 룰렛 ── */
+.wheel-card{padding:20px 18px 18px;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,250,244,.95))}
+.wheel-stage{position:relative;width:min(320px,76vw);margin:6px auto 14px;aspect-ratio:1/1}
+.wheel-stage canvas{width:100%;height:100%;display:block;border-radius:50%;box-shadow:0 18px 40px rgba(180,104,44,.18), inset 0 0 0 1px rgba(255,255,255,.9)}
+.pointer{
+  position:absolute;left:50%;top:-6px;transform:translateX(-50%);
+  width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;
+  border-top:24px solid var(--peach-d);filter:drop-shadow(0 3px 4px rgba(180,104,44,.35));z-index:2;
+}
+.pointer::after{
+  content:"";position:absolute;left:-5px;top:-13px;width:10px;height:10px;border-radius:50%;
+  background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.18);
+}
+.spin-btn{width:100%;font-size:16px;padding:15px;border-radius:18px}
+.spin-btn:disabled{opacity:.6}
+.spin-note{margin:10px 0 0;font-size:12px;color:var(--sub)}
+
+/* ── 결과 ── */
+.result-card{padding:18px;animation:pop .35s ease both}
+@keyframes pop{0%{opacity:0;transform:scale(.96)}100%{opacity:1;transform:none}}
+.res-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.res-badge{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;color:var(--peach-d);background:var(--peach-1);padding:5px 11px;border-radius:999px;font-weight:700}
+.res-main{display:flex;align-items:center;gap:14px}
+.res-emoji{
+  width:74px;height:74px;flex:0 0 auto;border-radius:24px;display:grid;place-items:center;font-size:38px;
+  background:linear-gradient(140deg,#FFF0E0,#FFE3EC 60%,#EFE9FC);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.9);
+  transition:transform .3s;
+}
+.res-name{font-family:"Jua",sans-serif;font-size:25px;line-height:1.25}
+.res-meta{font-size:12.5px;color:var(--ink2);margin-top:3px}
+.res-rows{margin-top:14px;border-top:1px dashed var(--line2);padding-top:12px;display:grid;gap:8px}
+.res-rows>div{display:flex;gap:10px;font-size:13.5px;align-items:flex-start}
+.res-rows span{flex:0 0 68px;color:var(--sub);font-size:12px;padding-top:1px}
+.res-rows b{font-weight:400;color:var(--ink);line-height:1.5}
+.res-btns{display:flex;gap:8px;margin-top:15px}
+.res-btns .btn{flex:1}
+
+/* ── 버튼 ── */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:13px 18px;border-radius:16px;font-size:14.5px;font-weight:700;
+  transition:transform .12s, box-shadow .12s;
+}
+.btn:active{transform:scale(.98)}
+.btn.primary{
+  background:linear-gradient(140deg,var(--peach),#E79A66);
+  color:#fff;box-shadow:0 10px 22px rgba(222,138,76,.30);
+}
+.btn.ghost{background:#fff;border:1px solid var(--line2);color:var(--ink2);font-weight:400}
+.btn.mint{background:linear-gradient(140deg,#5CAE8B,var(--mint));color:#fff;box-shadow:0 10px 22px rgba(79,158,124,.26)}
+.btn[disabled]{opacity:.5;cursor:default}
+
+/* ── 주간 기록 ── */
+.sec-title{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:26px 4px 6px}
+.sec-title h2{font-size:19px}
+.sec-title span{font-size:11.5px;color:var(--sub);padding-bottom:2px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 4px}
+.stat{background:linear-gradient(180deg,#FFFDFA,#FFF7EF);border:1px solid var(--line);border-radius:16px;padding:11px 8px;text-align:center}
+.stat b{display:block;font-family:"Jua",sans-serif;font-size:20px;color:var(--peach-d);line-height:1.2}
+.stat span{font-size:10.5px;color:var(--sub);letter-spacing:-.02em}
+.stat.m b{color:var(--mint-d)}
+.hist{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:2px}
+.hist li{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px dashed var(--line)}
+.hist li:last-child{border-bottom:0}
+.hist .he{font-size:18px;width:26px;text-align:center}
+.hist .hc{flex:1;min-width:0}
+.hist .hc b{display:block;font-size:14px;font-weight:400;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hist .hc small{color:var(--sub);font-size:11px}
+.hist .hd{color:var(--faint);font-size:16px;padding:2px 6px}
+.hist-empty{text-align:center;color:var(--sub);font-size:12.5px;padding:16px 6px 6px}
+
+/* ── 제휴 링크 ── */
+.reco{
+  display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;
+  background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.9);
+  border-radius:18px;padding:13px 15px;margin:8px 0;box-shadow:var(--shadow-s);
+  transition:transform .12s;
+}
+.reco:active{transform:scale(.99)}
+.reco .re{
+  width:42px;height:42px;flex:0 0 auto;border-radius:14px;display:grid;place-items:center;font-size:21px;
+  background:linear-gradient(140deg,#FFF0E2,#FFE1EA 60%,#EDE7FB);
+}
+.reco .rc{flex:1;min-width:0}
+.reco .tag{display:block;font-size:10.5px;color:var(--sub);letter-spacing:.02em}
+.reco b{display:block;font-size:14.5px;font-family:"Jua",sans-serif;font-weight:400;line-height:1.35}
+.reco small{display:block;color:var(--ink2);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reco .ra{color:var(--faint);font-size:16px}
+.disc{font-size:10.5px;color:var(--sub);text-align:center;margin:10px 0 0}
+.tools{display:flex;gap:8px;margin:16px 0 4px}
+.tools button{flex:1;padding:11px;border-radius:14px;background:rgba(255,255,255,.8);border:1px solid var(--line);color:var(--ink2);font-size:12.5px}
+.foot-note{text-align:center;font-size:11px;color:var(--sub);margin:16px 0 6px;line-height:1.7}
+
+/* ── 냉장고 ── */
+.fridge-box{padding:18px}
+.fridge-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.fridge-head b{font-family:"Jua",sans-serif;font-size:17px;font-weight:400}
+.fridge-head span{font-size:12px;color:var(--peach-d);background:var(--peach-1);padding:4px 10px;border-radius:999px}
+.ing-group{margin-top:13px}
+.ing-title{display:flex;align-items:center;gap:7px;font-size:11.5px;color:var(--sub);margin-bottom:7px}
+.ing-title::after{content:"";flex:1;height:1px;background:var(--line)}
+.ing-grid{display:flex;flex-wrap:wrap;gap:7px}
+.ing{
+  display:inline-flex;align-items:center;gap:5px;padding:8px 12px;border-radius:13px;font-size:13px;
+  background:#fff;border:1px solid var(--line);color:var(--ink2);transition:.13s;
+}
+.ing .ie{font-size:15px}
+.ing.on{background:linear-gradient(140deg,#EAF8F1,#DFF3E9);border-color:var(--mint);color:var(--mint-d);font-weight:700;box-shadow:0 4px 10px rgba(79,158,124,.14)}
+.preset-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px;padding-top:13px;border-top:1px dashed var(--line2)}
+.preset-row button{font-size:11.5px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 11px}
+.assume{margin:12px 0 0;font-size:11px;color:var(--sub);line-height:1.6}
+
+/* ── 레시피 ── */
+.rec-list{display:grid;gap:10px;margin-top:10px}
+.rec{
+  background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.9);border-radius:20px;
+  padding:15px 16px;box-shadow:var(--shadow-s);
+}
+.rec-head{display:flex;align-items:center;gap:11px}
+.rec-e{width:46px;height:46px;flex:0 0 auto;border-radius:15px;display:grid;place-items:center;font-size:24px;background:linear-gradient(140deg,#FFF1E3,#FFE4EC 60%,#EFE9FC)}
+.rec-hc{flex:1;min-width:0}
+.rec-hc b{display:block;font-family:"Jua",sans-serif;font-size:17px;font-weight:400;line-height:1.3}
+.rec-hc small{color:var(--ink2);font-size:11.5px}
+.rec-time{font-size:11px;color:var(--mint-d);background:var(--mint-1);padding:4px 9px;border-radius:999px;font-weight:700}
+.rec-ing{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.rec-ing span{font-size:11.5px;color:var(--ink2);background:#FBF6F0;border:1px solid var(--line);padding:3px 8px;border-radius:8px}
+.rec-steps{margin-top:9px}
+.rec-steps summary{font-size:12px;color:var(--peach-d);cursor:pointer;list-style:none;padding:3px 0}
+.rec-steps summary::-webkit-details-marker{display:none}
+.rec-steps summary::after{content:" ▾"}
+.rec-steps[open] summary::after{content:" ▴"}
+.rec-steps ol{margin:6px 0 0;padding-left:18px;font-size:12.5px;color:var(--ink2);line-height:1.7}
+.rec-tip{margin:8px 0 0;font-size:11.5px;color:var(--mint-d);background:var(--mint-1);padding:8px 10px;border-radius:11px;line-height:1.55}
+.rec-btns{display:flex;gap:6px;margin-top:11px}
+.rec-btns button{
+  flex:1;padding:9px;border-radius:12px;font-size:12px;font-weight:700;
+  background:#FFF7EF;border:1px solid #F6E2D0;color:var(--peach-d);
+}
+.rec-btns button.alt{background:#EFF9F3;border-color:#D6EDE1;color:var(--mint-d)}
+.near{
+  display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:15px;
+  background:rgba(255,255,255,.8);border:1px dashed var(--line2);margin-bottom:7px;
+}
+.near .ne{font-size:20px;width:28px;text-align:center}
+.near .nc{flex:1;min-width:0}
+.near b{display:block;font-size:13.5px;font-weight:400;line-height:1.3}
+.near small{color:var(--sub);font-size:11px}
+.near .miss{font-size:10.5px;color:var(--amber);background:var(--amber-bg);padding:4px 8px;border-radius:8px;white-space:nowrap}
+.fridge-empty{text-align:center;padding:26px 10px 14px;color:var(--sub);font-size:13px;line-height:1.8}
+.fridge-empty b{display:block;font-family:"Jua",sans-serif;font-size:17px;color:var(--ink2);font-weight:400;margin-bottom:4px}
+
+/* ── 카드 탭 ── */
+.seg{display:flex;gap:4px;background:#FBF3EA;padding:4px;border-radius:14px;margin:10px 0 12px}
+.seg button{flex:1;padding:9px;border-radius:11px;font-size:12.5px;color:var(--ink2)}
+.seg button.on{background:#fff;color:var(--peach-d);font-weight:700;box-shadow:0 3px 8px rgba(180,104,44,.12)}
+.card-preview-card{padding:16px;text-align:center}
+.card-empty{padding:40px 16px;color:var(--sub);font-size:13px;line-height:1.8}
+.card-preview{width:100%;border-radius:16px;display:block;box-shadow:0 10px 26px rgba(60,51,48,.14)}
+.card-btns{display:flex;gap:8px;margin-top:14px}
+.card-btns .btn{flex:1}
+.caption-preview{margin-top:12px;text-align:left;font-size:11.5px;color:var(--ink2);background:#FBF7F2;border-radius:12px;padding:11px 13px;white-space:pre-line;line-height:1.65;word-break:break-all}
+
+/* ── 하단 내비 ── */
+.nav{
+  position:fixed;left:0;right:0;bottom:0;z-index:40;
+  display:flex;justify-content:center;gap:2px;
+  padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));
+  background:rgba(255,251,245,.94);backdrop-filter:blur(14px);
+  border-top:1px solid rgba(60,51,48,.06);
+}
+.nav button{
+  flex:1;max-width:150px;display:flex;flex-direction:column;align-items:center;gap:1px;
+  padding:6px 4px;border-radius:14px;color:var(--sub);font-size:10.5px;
+}
+.nav button .ni{font-size:20px;line-height:1.25;filter:grayscale(.35);opacity:.75}
+.nav button.on{color:var(--peach-d);background:var(--peach-1)}
+.nav button.on .ni{filter:none;opacity:1}
+
+/* ── 토스트 ── */
+.toast{
+  position:fixed;left:50%;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom,0px) + 18px);
+  transform:translate(-50%,12px);z-index:60;
+  background:rgba(60,51,48,.94);color:#fff;font-size:12.5px;
+  padding:11px 17px;border-radius:999px;opacity:0;pointer-events:none;transition:.22s;
+  max-width:calc(100vw - 48px);text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.18);
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ── 안내 시트 ── */
+.sheet{position:fixed;inset:0;z-index:70;display:none}
+.sheet.on{display:block}
+.sheet .dim{position:absolute;inset:0;background:rgba(40,32,28,.35);animation:fadein .2s both}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.sheet .panel{
+  position:absolute;left:0;right:0;bottom:0;max-height:86vh;overflow:auto;
+  background:var(--cream);border-radius:26px 26px 0 0;padding:22px 20px calc(24px + env(safe-area-inset-bottom,0px));
+  animation:up .26s ease both;
+}
+@keyframes up{from{transform:translateY(30px)}to{transform:none}}
+.sheet h3{font-size:19px;margin-bottom:10px}
+.sheet p{margin:0 0 9px;font-size:13px;color:var(--ink2);line-height:1.75}
+.sheet p b{color:var(--ink);font-weight:400}
+.sheet .close{margin-top:12px;width:100%}
+@media (min-width:560px){
+  .card{padding:22px}
+  .hero-title{font-size:32px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <div class="brand-ico">🍽️</div>
+    <div>
+      <b>오늘 뭐 먹지?</b>
+      <span>단단콩 · 메뉴 룰렛 &amp; 냉장고 파먹기</span>
+    </div>
+  </div>
+  <button class="icon-btn" id="infoBtn" aria-label="이 앱 사용법">?</button>
+</header>
+
+<main class="wrap">
+
+  <!-- ══════════ 탭 1 · 룰렛 ══════════ -->
+  <section class="tab active" id="tab-roulette" aria-label="메뉴 룰렛">
+
+    <div class="card hero">
+      <div class="hero-kicker">TODAY'S MENU ROULETTE</div>
+      <div class="hero-title">돌려돌려,<br><em>오늘 뭐 먹지?</em></div>
+      <p class="hero-note">필터 하나 고르고 룰렛만 돌리면 한 끼 고민 끝. 당첨 메뉴의 1인분 칼로리·예산·추천 반찬까지 알려 드려요. 기록은 내 폰에만 저장돼요.</p>
+      <div class="meal-row" id="mealRow">
+        <button class="meal on" data-meal="점심">☀️ 점심</button>
+        <button class="meal" data-meal="저녁">🌙 저녁</button>
+        <button class="meal" data-meal="야식">🌃 야식</button>
+      </div>
+    </div>
+
+    <div class="filters" id="catFilters" aria-label="음식 카테고리">
+      <button class="chip on" data-cat="전체">전체</button>
+      <button class="chip" data-cat="한식">🍚 한식</button>
+      <button class="chip" data-cat="중식">🥟 중식</button>
+      <button class="chip" data-cat="일식">🍣 일식</button>
+      <button class="chip" data-cat="양식">🍝 양식</button>
+      <button class="chip" data-cat="야식">🍗 야식</button>
+      <button class="chip" data-cat="자취초간단">🍳 자취초간단</button>
+    </div>
+
+    <div class="card wheel-card">
+      <div class="wheel-stage">
+        <div class="pointer" aria-hidden="true"></div>
+        <canvas id="wheel" width="640" height="640" aria-label="메뉴 룰렛 판"></canvas>
+      </div>
+      <button class="btn primary spin-btn" id="spinBtn">🎡 룰렛 돌리기</button>
+      <p class="spin-note" id="spinNote">필터를 고르면 그 안에서만 골라 드려요 · 룰렛을 눌러도 돌아가요</p>
+    </div>
+
+    <div id="resultBox" hidden></div>
+
+    <div class="card" id="weekCard">
+      <div class="fridge-head">
+        <b>이번 주 먹은 기록</b>
+        <span id="weekRange">최근 7일</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><b id="statCount">0</b><span>끼니 기록</span></div>
+        <div class="stat m"><b id="statTop">-</b><span>제일 많이 고른 메뉴</span></div>
+        <div class="stat"><b id="statCal">0</b><span>평균 kcal</span></div>
+      </div>
+      <ul class="hist" id="histList"></ul>
+      <p class="hist-empty" id="histEmpty">아직 기록이 없어요. 룰렛을 돌리고 <b>이걸로 결정</b>을 눌러 보세요.</p>
+      <div class="tools">
+        <button id="backupBtn">⬇ 기록 백업</button>
+        <button id="restoreBtn">⬆ 백업 불러오기</button>
+        <input type="file" id="restoreFile" accept="application/json,.json" hidden>
+      </div>
+    </div>
+
+    <div class="sec-title">
+      <h2>이 메뉴, 더 맛있게</h2>
+      <span>단단콩의 자취 채널</span>
+    </div>
+
+    <a class="reco" href="https://www.youtube.com/@jachwi_3min" target="_blank" rel="noopener noreferrer">
+      <span class="re">🍳</span>
+      <span class="rc">
+        <span class="tag">유튜브 쇼츠 · 매일</span>
+        <b>자취생 3분 레시피</b>
+        <small>불 없이·3분 안에 끝나는 자취 한 끼</small>
+      </span>
+      <span class="ra">→</span>
+    </a>
+
+    <a class="reco" href="https://www.latpeed.com/products/WmxTd" target="_blank" rel="noopener noreferrer">
+      <span class="re">📒</span>
+      <span class="rc">
+        <span class="tag">2027 가계부 · 래피드</span>
+        <b>2027 만년형 가계부 플래너 7종 풀세트</b>
+        <small>식비까지 기록하고 싶을 때 · 5,000원</small>
+      </span>
+      <span class="ra">→</span>
+    </a>
+
+    <a class="reco" href="https://marpple.shop/kr/dandankong_shop" target="_blank" rel="noopener noreferrer">
+      <span class="re">🍀</span>
+      <span class="rc">
+        <span class="tag">굿즈 · 마플샵</span>
+        <b>단단콩의취향공방</b>
+        <small>똥머리 모찌 후드티 · 에코백 · 볼캡</small>
+      </span>
+      <span class="ra">→</span>
+    </a>
+
+    <p class="disc">이 페이지에는 단단콩의 제휴·판매 링크가 포함되어 있어요.</p>
+    <p class="foot-note">광고 없음 · 회원가입 없음 · 개인정보 입력 없음<br>칼로리와 예산은 1인분 기준 대략적인 값이에요.</p>
+
+  </section>
+
+  <!-- ══════════ 탭 2 · 냉장고 ══════════ -->
+  <section class="tab" id="tab-fridge" aria-label="냉장고 파먹기">
+
+    <div class="card hero">
+      <div class="hero-kicker">FRIDGE RAID · 3 MIN</div>
+      <div class="hero-title">있는 재료로<br><em>뭐 해 먹지?</em></div>
+      <p class="hero-note">냉장고에 있는 재료를 눌러 보세요. 지금 바로 만들 수 있는 초간단 레시피와, 재료 하나만 더 있으면 되는 메뉴를 골라 드려요.</p>
+    </div>
+
+    <div class="card fridge-box">
+      <div class="fridge-head">
+        <b>🧊 내 냉장고</b>
+        <span id="ingCount">0개 선택</span>
+      </div>
+      <div id="ingGroups"></div>
+      <div class="preset-row">
+        <button data-preset="basic">자취 표준 세트</button>
+        <button data-preset="minimal">텅 빈 냉장고</button>
+        <button data-preset="clear">전체 해제</button>
+      </div>
+      <p class="assume">간장·참기름·고추장·된장·소금·설탕·식용유 같은 기본 양념은 있다고 보고 골라요.</p>
+    </div>
+
+    <div id="recipeResults">
+      <div class="card fridge-empty">
+        <b>재료를 2개만 골라도 바로 나와요</b>
+        계란 · 즉석밥 · 김치만 있으면 만들 수 있는 게 꽤 많아요.<br>칩을 눌러 시작해 보세요.
+      </div>
+    </div>
+
+    <p class="foot-note">레시피는 자취생 눈높이의 대략적인 안내예요.<br>조리 시간은 1인분·전자레인지 포함 기준.</p>
+
+  </section>
+
+  <!-- ══════════ 탭 3 · 카드 ══════════ -->
+  <section class="tab" id="tab-card" aria-label="스토리 카드">
+
+    <div class="sec-title">
+      <h2>오늘의 한 끼 카드</h2>
+      <span>1080 × 1350</span>
+    </div>
+
+    <div class="seg" id="cardSeg">
+      <button class="on" data-mode="menu">🎡 룰렛 결과</button>
+      <button data-mode="fridge">🧊 냉장고 레시피</button>
+    </div>
+
+    <div class="meal-row" id="mealRow2" style="margin:0 0 12px">
+      <button class="meal on" data-meal="점심">☀️ 점심</button>
+      <button class="meal" data-meal="저녁">🌙 저녁</button>
+      <button class="meal" data-meal="야식">🌃 야식</button>
+    </div>
+
+    <div class="card card-preview-card">
+      <div class="card-empty" id="cardEmpty">
+        룰렛을 돌리거나 냉장고에서 레시피를 고르면<br>스토리에 올릴 카드가 여기에 만들어져요.
+      </div>
+      <img class="card-preview" id="cardPreview" alt="오늘의 한 끼 결과 카드 미리보기" hidden>
+      <div class="card-btns">
+        <button class="btn primary" id="shareBtn" disabled>📤 저장 · 공유</button>
+        <button class="btn ghost" id="copyCaption" disabled>📋 문구 복사</button>
+      </div>
+      <div class="caption-preview" id="captionPreview" hidden></div>
+    </div>
+
+    <div class="card">
+      <h3 style="font-size:15px;margin-bottom:6px">카드에 담기는 것</h3>
+      <p style="margin:0;font-size:12px;color:var(--ink2);line-height:1.7">
+        · 오늘 고른 메뉴와 칼로리·예산·추천 반찬 (냉장고 레시피는 쓴 재료)<br>
+        · 날짜와 <b>단단콩</b> 브랜드만<br>
+        이름·연락처 같은 개인정보는 들어가지 않아요.
+      </p>
+    </div>
+
+    <p class="foot-note">카드는 인스타 스토리(9:16 계열)에 맞춘 1080×1350이에요.<br>저장 후 스토리에 올리면 돼요.</p>
+
+  </section>
+
+</main>
+
+<nav class="nav" role="tablist" aria-label="메뉴">
+  <button class="on" data-tab="roulette"><span class="ni">🎡</span>룰렛</button>
+  <button data-tab="fridge"><span class="ni">🧊</span>냉장고</button>
+  <button data-tab="card"><span class="ni">📸</span>카드</button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="sheet" id="infoSheet" role="dialog" aria-modal="true" aria-label="이 앱 사용법">
+  <div class="dim" data-close="1"></div>
+  <div class="panel">
+    <h3>오늘 뭐 먹지?, 이렇게 써요</h3>
+    <p><b>1. 필터 고르고 룰렛.</b> 한식·중식·일식·양식·야식·자취초간단 중에 고르면, 그 안에서만 골라 돌려 드려요. 점심·저녁·야식도 골라 두면 카드에 맞게 들어가요.</p>
+    <p><b>2. 당첨 메뉴는 1인분 기준.</b> 대략적인 칼로리, 예산, 추천 반찬, 한 줄 팁까지 같이 알려 드려요.</p>
+    <p><b>3. 냉장고 파먹기.</b> 있는 재료를 누르면 <b>지금 바로 만들 수 있는</b> 초간단 레시피가 먼저 나오고, <b>하나만 더 있으면</b> 되는 메뉴도 보여 드려요.</p>
+    <p><b>4. 결과 카드.</b> 1080×1350 이미지로 저장해 인스타 스토리에 올릴 수 있어요. 문구도 복사돼요.</p>
+    <p style="color:var(--peach-d)"><b>기록은 내 폰에만.</b> 서버로 보내지 않고, 광고·회원가입도 없어요. 브라우저 기록을 지우면 함께 사라지니 가끔 백업해 두세요.</p>
+    <button class="btn ghost close" data-close="1">확인</button>
+  </div>
+</div>
+
+<noscript>
+  <div style="padding:24px;text-align:center;font-size:14px;color:#6E625C">
+    이 앱은 자바스크립트가 필요해요. 브라우저 설정에서 자바스크립트를 켜 주세요.
+  </div>
+</noscript>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
